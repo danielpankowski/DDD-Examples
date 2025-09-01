@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Bp1B9b7H5q9MbFQ+h+iFQD7vvB12w14Pb+wEAxTGr50=",
+  "Source": "DDD-DomainModelEventSourcing",
+  "BasePath": "_content/DDD-DomainModelEventSourcing",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\DDD-DomainModelEventSourcing.props" />
+</Project>

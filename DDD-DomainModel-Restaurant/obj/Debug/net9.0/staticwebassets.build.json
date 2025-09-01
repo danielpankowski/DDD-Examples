@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "wd4mJ8HO5fhITJxoJx1cXGLQuRWif3qGBW0fEaAr6Vw=",
+  "Source": "DDD-DomainModel-Restaurant",
+  "BasePath": "_content/DDD-DomainModel-Restaurant",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

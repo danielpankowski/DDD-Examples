@@ -1,0 +1,6 @@
+@DDD_DomainModel_Restaurant_HostAddress = http://localhost:5285
+
+GET {{DDD_DomainModel_Restaurant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

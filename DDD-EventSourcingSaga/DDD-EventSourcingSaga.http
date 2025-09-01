@@ -1,0 +1,6 @@
+@DDD_EventSourcingSaga_HostAddress = http://localhost:5190
+
+GET {{DDD_EventSourcingSaga_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

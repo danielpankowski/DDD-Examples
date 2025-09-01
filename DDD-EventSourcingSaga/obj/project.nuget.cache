@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "5thNlN1STAY=",
+  "success": true,
+  "projectFilePath": "D:\\Repository\\Learning\\DDD\\DDD-Restaurant\\DDD-EventSourcingSaga\\DDD-EventSourcingSaga.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\scalar.aspnetcore\\2.7.2\\scalar.aspnetcore.2.7.2.nupkg.sha512"
+  ],
+  "logs": []
+}

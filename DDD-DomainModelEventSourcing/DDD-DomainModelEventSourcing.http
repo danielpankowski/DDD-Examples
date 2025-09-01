@@ -1,0 +1,6 @@
+@DDD_DomainModelEventSourcing_HostAddress = http://localhost:5287
+
+GET {{DDD_DomainModelEventSourcing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

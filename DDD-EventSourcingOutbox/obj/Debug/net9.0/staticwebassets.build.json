@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "cR4L03xRy0T7q3qqU2Za7g/Pn2QBgGdtykC7Ve3RR5M=",
+  "Source": "DDD-EventSourcingOutbox",
+  "BasePath": "_content/DDD-EventSourcingOutbox",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

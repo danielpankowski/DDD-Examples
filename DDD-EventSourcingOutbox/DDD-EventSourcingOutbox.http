@@ -1,0 +1,6 @@
+@DDD_EventSourcingOutbox_HostAddress = http://localhost:5230
+
+GET {{DDD_EventSourcingOutbox_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

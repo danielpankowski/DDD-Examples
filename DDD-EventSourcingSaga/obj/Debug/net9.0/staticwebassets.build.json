@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "irzy+85t/sUlOja6jaSxGzftLu8l+KQ72NdO+uamEGE=",
+  "Source": "DDD-EventSourcingSaga",
+  "BasePath": "_content/DDD-EventSourcingSaga",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
