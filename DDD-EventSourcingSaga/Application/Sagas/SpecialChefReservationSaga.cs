@@ -23,10 +23,6 @@ public class SpecialChefReservationSaga
     public void HandleReservation(string customerName, Phone phone, ReservationDate date, int tableNumber, string chefId)
     {
         // 1️⃣ Sprawdzenie czy rezerwacja już istnieje
-        var existingReservation = _reservations.GetByCustomerName(customerName);
-        if (existingReservation is not null && !existingReservation.IsCancelled)
-            throw new InvalidOperationException("Reservation already exists");
-
         _reservationDomainService.EnsureTableAvailable(tableNumber, date);
 
         ReservationAggregate reservation = null;
@@ -39,7 +35,6 @@ public class SpecialChefReservationSaga
 
             // 3️⃣ Rezerwujemy kucharza
             var chef = _chefs.GetById(chefId) ?? throw new InvalidOperationException("Chef not found");
-
             if (!chef.TryBookTable(reservation.Id))
             {
                 // Kompensacja: anulowanie rezerwacji
